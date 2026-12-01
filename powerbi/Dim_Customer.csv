@@ -1,0 +1,755 @@
+Customer_ID,Customer_Name,Customer_Segment,Region,State,City
+C-0070,Kavita Banerjee,High Value,West,Rajasthan,Jaipur
+C-0016,Neha Joshi,High Value,Central,Madhya Pradesh,Bhopal
+C-0115,Neha Mehta,High Value,West,Rajasthan,Jaipur
+C-0066,Amit Patil,High Value,West,Rajasthan,Jaipur
+C-0044,Divya Nair,Medium Value,South,Tamil Nadu,Chennai
+C-0982,Sanjay Shah,Low Value,West,Maharashtra,Mumbai
+C-0050,Anita Deshmukh,High Value,North,Punjab,Ludhiana
+C-0108,Sanjay Shah,High Value,South,Kerala,Kochi
+C-0080,Manoj Deshmukh,High Value,South,Tamil Nadu,Chennai
+C-0120,Pooja Reddy,High Value,South,Kerala,Kochi
+C-0134,Amit Iyer,Medium Value,Central,Chhattisgarh,Raipur
+C-0052,Rohan Jain,Medium Value,East,Bihar,Patna
+C-0142,Kavita Banerjee,High Value,West,Rajasthan,Jaipur
+C-0028,Sneha Sharma,Medium Value,West,Maharashtra,Mumbai
+C-0105,Ankit Patil,High Value,East,Odisha,Bhubaneswar
+C-0107,Rina Kulkarni,Medium Value,South,Karnataka,Bengaluru
+C-0079,Meera Banerjee,High Value,Central,Chhattisgarh,Raipur
+C-0011,Divya Pillai,Medium Value,North,Uttar Pradesh,Lucknow
+C-0136,Anita Khan,Low Value,West,Rajasthan,Jaipur
+C-0150,Suresh Gupta,Low Value,East,Odisha,Bhubaneswar
+C-0001,Aarav Iyer,Low Value,South,Tamil Nadu,Chennai
+C-0036,Anita Joshi,High Value,Central,Madhya Pradesh,Indore
+C-0074,Pooja Iyer,High Value,West,Rajasthan,Jaipur
+C-0093,Vikram Mehta,Medium Value,South,Telangana,Hyderabad
+C-0089,Vivaan Rao,High Value,North,Haryana,Gurugram
+C-0013,Aarav Mehta,Medium Value,Central,Madhya Pradesh,Indore
+C-0072,Sanjay Reddy,Medium Value,South,Karnataka,Bengaluru
+C-0106,Ankit Kulkarni,Low Value,North,Punjab,Ludhiana
+C-0126,Vivaan Pillai,High Value,South,Kerala,Kochi
+C-0030,Manoj Mehta,Medium Value,West,Maharashtra,Mumbai
+C-0551,Aditya Iyer,Medium Value,South,Karnataka,Bengaluru
+C-0133,Vivaan Das,High Value,West,Maharashtra,Mumbai
+C-0112,Kavita Gupta,Medium Value,North,Delhi,Delhi
+C-0118,Suresh Jain,Low Value,West,Rajasthan,Jaipur
+C-0469,Vikram Sharma,Low Value,West,Maharashtra,Pune
+C-0101,Rohan Reddy,High Value,West,Gujarat,Ahmedabad
+C-0055,Priya Shah,Low Value,Central,Madhya Pradesh,Indore
+C-0129,Anita Jain,High Value,South,Kerala,Kochi
+C-0507,Sneha Joshi,Medium Value,South,Telangana,Hyderabad
+C-0558,Karan Pillai,High Value,West,Gujarat,Ahmedabad
+C-0326,Priya Banerjee,High Value,East,Odisha,Bhubaneswar
+C-0102,Sneha Verma,High Value,West,Maharashtra,Pune
+C-0997,Manoj Reddy,High Value,Central,Chhattisgarh,Raipur
+C-0081,Deepak Rao,Medium Value,South,Karnataka,Bengaluru
+C-0157,Suresh Singh,High Value,West,Maharashtra,Mumbai
+C-0015,Aditya Verma,Medium Value,East,Bihar,Patna
+C-0056,Sneha Kulkarni,Medium Value,East,Odisha,Bhubaneswar
+C-0942,Aarav Banerjee,High Value,West,Gujarat,Ahmedabad
+C-0091,Vivaan Patil,Low Value,West,Gujarat,Ahmedabad
+C-0012,Suresh Kulkarni,High Value,North,Haryana,Gurugram
+C-0895,Pooja Patil,Medium Value,West,Maharashtra,Mumbai
+C-0069,Divya Joshi,High Value,West,Gujarat,Ahmedabad
+C-0095,Sanjay Patil,Medium Value,Central,Madhya Pradesh,Indore
+C-0141,Suresh Rao,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0004,Isha Khan,Medium Value,North,Delhi,Delhi
+C-0451,Ankit Khan,High Value,Central,Chhattisgarh,Raipur
+C-0149,Vikram Jain,Medium Value,East,Odisha,Bhubaneswar
+C-0117,Rohan Kulkarni,Low Value,South,Telangana,Hyderabad
+C-0062,Sanjay Jain,Low Value,West,Maharashtra,Pune
+C-0003,Sneha Khan,High Value,South,Karnataka,Bengaluru
+C-0834,Suresh Khan,High Value,Central,Madhya Pradesh,Indore
+C-0443,Aditya Shah,High Value,West,Rajasthan,Jaipur
+C-0286,Rina Das,High Value,West,Maharashtra,Pune
+C-0113,Aarav Verma,High Value,East,Odisha,Bhubaneswar
+C-0958,Priya Deshmukh,Low Value,West,Maharashtra,Pune
+C-0934,Aarav Jain,Medium Value,East,Bihar,Patna
+C-0161,Aditya Sharma,Medium Value,South,Kerala,Kochi
+C-0708,Ankit Sharma,Low Value,North,Uttar Pradesh,Lucknow
+C-0088,Aditya Patil,Medium Value,North,Haryana,Gurugram
+C-0057,Kavita Khan,Low Value,East,Odisha,Bhubaneswar
+C-0147,Vikram Chavan,High Value,East,Odisha,Bhubaneswar
+C-0130,Rohan Gupta,High Value,South,Kerala,Kochi
+C-0040,Rohan Reddy,Low Value,North,Delhi,Delhi
+C-0378,Divya Gupta,Low Value,West,Rajasthan,Jaipur
+C-0029,Vivaan Reddy,High Value,West,Gujarat,Ahmedabad
+C-0832,Sneha Kulkarni,Medium Value,Central,Madhya Pradesh,Indore
+C-0956,Suresh Rao,High Value,North,Delhi,Delhi
+C-0082,Neha Chavan,Medium Value,West,Maharashtra,Pune
+C-0051,Aditya Khan,Medium Value,East,Odisha,Bhubaneswar
+C-0022,Karan Sharma,Low Value,North,Punjab,Ludhiana
+C-0063,Aarav Nair,High Value,North,Haryana,Gurugram
+C-0301,Aarav Jain,High Value,East,Bihar,Patna
+C-0396,Neha Iyer,High Value,East,Odisha,Bhubaneswar
+C-0094,Karan Chavan,High Value,North,Punjab,Ludhiana
+C-0127,Rina Sharma,Low Value,South,Tamil Nadu,Chennai
+C-0844,Isha Jain,High Value,West,Rajasthan,Jaipur
+C-0230,Manoj Das,High Value,South,Karnataka,Bengaluru
+C-0447,Aditya Sharma,Low Value,West,Rajasthan,Jaipur
+C-0465,Nikhil Shah,Low Value,North,Punjab,Ludhiana
+C-0729,Rohan Banerjee,High Value,North,Uttar Pradesh,Lucknow
+C-0588,Anita Gupta,High Value,North,Punjab,Ludhiana
+C-0698,Manoj Reddy,High Value,South,Tamil Nadu,Chennai
+C-0599,Manoj Chavan,High Value,North,Haryana,Gurugram
+C-0534,Manoj Sharma,High Value,East,Odisha,Bhubaneswar
+C-0869,Anita Nair,High Value,West,Gujarat,Ahmedabad
+C-0787,Rahul Nair,High Value,North,Uttar Pradesh,Lucknow
+C-0137,Sneha Chavan,Medium Value,West,Rajasthan,Jaipur
+C-0215,Divya Shah,Low Value,Central,Madhya Pradesh,Indore
+C-0068,Pooja Banerjee,Low Value,North,Delhi,Delhi
+C-0405,Sneha Iyer,Low Value,East,Odisha,Bhubaneswar
+C-0263,Kavita Rao,High Value,South,Kerala,Kochi
+C-0737,Priya Rao,High Value,North,Haryana,Gurugram
+C-0037,Rina Nair,Medium Value,South,Kerala,Kochi
+C-0148,Neha Rao,Low Value,South,Kerala,Kochi
+C-0929,Isha Reddy,Low Value,West,Maharashtra,Mumbai
+C-0104,Vikram Joshi,Low Value,South,Tamil Nadu,Chennai
+C-0143,Kavita Kulkarni,Low Value,East,Bihar,Patna
+C-0121,Suresh Pillai,Low Value,North,Delhi,Delhi
+C-0092,Rahul Banerjee,Medium Value,West,Rajasthan,Jaipur
+C-0550,Aarav Singh,Low Value,West,Gujarat,Ahmedabad
+C-0038,Kavita Rao,Medium Value,West,Maharashtra,Pune
+C-0131,Karan Reddy,High Value,South,Kerala,Kochi
+C-0404,Aarav Patil,Medium Value,East,Bihar,Patna
+C-0039,Pooja Kulkarni,High Value,East,West Bengal,Kolkata
+C-0122,Ankit Verma,Low Value,East,West Bengal,Kolkata
+C-0026,Sneha Joshi,Low Value,West,Maharashtra,Mumbai
+C-0110,Divya Shah,Medium Value,East,Odisha,Bhubaneswar
+C-0399,Vivaan Kulkarni,Medium Value,East,Bihar,Patna
+C-0007,Vivaan Verma,Medium Value,South,Telangana,Hyderabad
+C-0032,Karan Singh,High Value,South,Tamil Nadu,Chennai
+C-0128,Priya Mehta,Low Value,North,Haryana,Gurugram
+C-0695,Rohan Banerjee,Low Value,North,Haryana,Gurugram
+C-0132,Manoj Jain,High Value,South,Telangana,Hyderabad
+C-0146,Vivaan Chavan,Medium Value,East,Odisha,Bhubaneswar
+C-0111,Nikhil Jain,Low Value,West,Maharashtra,Mumbai
+C-0017,Meera Joshi,Medium Value,Central,Chhattisgarh,Raipur
+C-0019,Suresh Kulkarni,Medium Value,North,Uttar Pradesh,Lucknow
+C-0350,Pooja Reddy,High Value,West,Maharashtra,Pune
+C-0930,Suresh Patil,High Value,South,Tamil Nadu,Chennai
+C-0047,Rohan Mehta,Low Value,North,Uttar Pradesh,Lucknow
+C-0010,Rina Pillai,Medium Value,North,Delhi,Delhi
+C-0388,Ankit Nair,Low Value,South,Tamil Nadu,Chennai
+C-0006,Suresh Reddy,Low Value,West,Rajasthan,Jaipur
+C-0266,Ankit Khan,High Value,West,Gujarat,Ahmedabad
+C-0884,Deepak Iyer,High Value,East,Odisha,Bhubaneswar
+C-0103,Aditya Joshi,Medium Value,North,Uttar Pradesh,Lucknow
+C-0943,Anita Khan,Medium Value,West,Gujarat,Ahmedabad
+C-0156,Sneha Deshmukh,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0023,Rahul Patil,Medium Value,East,West Bengal,Kolkata
+C-0726,Isha Iyer,Medium Value,West,Rajasthan,Jaipur
+C-0398,Rahul Chavan,Medium Value,Central,Chhattisgarh,Raipur
+C-0048,Neha Verma,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0667,Anita Das,Medium Value,East,Bihar,Patna
+C-0975,Neha Patil,High Value,North,Uttar Pradesh,Lucknow
+C-0763,Karan Sharma,High Value,North,Uttar Pradesh,Lucknow
+C-0208,Isha Nair,Low Value,East,Bihar,Patna
+C-0100,Vikram Chavan,Medium Value,West,Maharashtra,Mumbai
+C-0278,Sanjay Rao,Medium Value,Central,Madhya Pradesh,Indore
+C-0634,Divya Jain,Low Value,Central,Madhya Pradesh,Bhopal
+C-0217,Rina Sharma,Medium Value,West,Gujarat,Ahmedabad
+C-0531,Amit Nair,Medium Value,Central,Chhattisgarh,Raipur
+C-0461,Deepak Joshi,Low Value,West,Rajasthan,Jaipur
+C-0005,Amit Nair,High Value,North,Haryana,Gurugram
+C-0484,Kavita Verma,Medium Value,South,Karnataka,Bengaluru
+C-0123,Rohan Joshi,Low Value,South,Tamil Nadu,Chennai
+C-0144,Divya Shah,High Value,North,Haryana,Gurugram
+C-0407,Suresh Pillai,Low Value,East,Odisha,Bhubaneswar
+C-0730,Manoj Jain,Medium Value,West,Gujarat,Ahmedabad
+C-0543,Deepak Patil,Medium Value,North,Haryana,Gurugram
+C-0894,Divya Jain,Medium Value,North,Delhi,Delhi
+C-0317,Nikhil Reddy,Medium Value,West,Maharashtra,Mumbai
+C-0445,Suresh Rao,Low Value,North,Punjab,Ludhiana
+C-0085,Sanjay Joshi,High Value,South,Karnataka,Bengaluru
+C-0933,Suresh Patil,High Value,West,Maharashtra,Mumbai
+C-0866,Sanjay Nair,Medium Value,North,Punjab,Ludhiana
+C-0046,Deepak Iyer,Medium Value,West,Rajasthan,Jaipur
+C-0087,Anita Sharma,Low Value,West,Gujarat,Ahmedabad
+C-0923,Ankit Chavan,High Value,North,Punjab,Ludhiana
+C-0433,Amit Gupta,Medium Value,Central,Chhattisgarh,Raipur
+C-0002,Vivaan Pillai,Low Value,South,Kerala,Kochi
+C-0904,Manoj Khan,Low Value,North,Haryana,Gurugram
+C-0499,Aditya Pillai,High Value,South,Tamil Nadu,Chennai
+C-0602,Neha Shah,High Value,South,Telangana,Hyderabad
+C-0837,Neha Deshmukh,High Value,South,Kerala,Kochi
+C-0549,Rahul Rao,High Value,Central,Chhattisgarh,Raipur
+C-0180,Rina Verma,High Value,West,Rajasthan,Jaipur
+C-0482,Anita Patil,Low Value,West,Gujarat,Ahmedabad
+C-0359,Rahul Reddy,High Value,West,Gujarat,Ahmedabad
+C-0501,Sneha Kulkarni,Medium Value,South,Tamil Nadu,Chennai
+C-0054,Sanjay Das,Medium Value,South,Kerala,Kochi
+C-0494,Deepak Banerjee,Medium Value,West,Maharashtra,Pune
+C-0018,Kavita Patil,Medium Value,South,Kerala,Kochi
+C-0918,Vikram Deshmukh,Low Value,North,Delhi,Delhi
+C-0449,Meera Mehta,High Value,South,Telangana,Hyderabad
+C-0369,Amit Joshi,Low Value,South,Telangana,Hyderabad
+C-0155,Manoj Gupta,Low Value,West,Maharashtra,Pune
+C-0632,Rohan Nair,Medium Value,South,Tamil Nadu,Chennai
+C-0219,Meera Singh,Medium Value,North,Uttar Pradesh,Lucknow
+C-0324,Anita Sharma,Low Value,West,Maharashtra,Pune
+C-0090,Suresh Pillai,Low Value,West,Maharashtra,Pune
+C-0071,Kavita Das,Low Value,West,Maharashtra,Mumbai
+C-0976,Manoj Rao,Low Value,North,Uttar Pradesh,Lucknow
+C-0743,Rohan Patil,High Value,South,Kerala,Kochi
+C-0179,Anita Khan,High Value,North,Punjab,Ludhiana
+C-0224,Suresh Kulkarni,Low Value,South,Karnataka,Bengaluru
+C-0145,Rina Das,Low Value,North,Haryana,Gurugram
+C-0745,Isha Banerjee,Medium Value,South,Kerala,Kochi
+C-0284,Pooja Nair,Medium Value,North,Uttar Pradesh,Lucknow
+C-0704,Pooja Reddy,Low Value,South,Karnataka,Bengaluru
+C-0058,Nikhil Iyer,Low Value,South,Telangana,Hyderabad
+C-0946,Rohan Banerjee,Low Value,South,Telangana,Hyderabad
+C-0178,Sneha Rao,Medium Value,Central,Chhattisgarh,Raipur
+C-0176,Kavita Chavan,Medium Value,West,Rajasthan,Jaipur
+C-0421,Neha Kulkarni,Medium Value,Central,Chhattisgarh,Raipur
+C-0535,Rina Gupta,Medium Value,North,Uttar Pradesh,Lucknow
+C-0554,Sneha Patil,Medium Value,East,Bihar,Patna
+C-0167,Karan Nair,Low Value,North,Delhi,Delhi
+C-0713,Ankit Gupta,Low Value,East,West Bengal,Kolkata
+C-0849,Ankit Khan,High Value,West,Maharashtra,Mumbai
+C-0528,Vikram Joshi,High Value,Central,Madhya Pradesh,Indore
+C-0754,Rina Chavan,Low Value,South,Kerala,Kochi
+C-0306,Vivaan Khan,Low Value,North,Delhi,Delhi
+C-0171,Sanjay Deshmukh,Low Value,South,Kerala,Kochi
+C-0452,Nikhil Pillai,Low Value,Central,Madhya Pradesh,Bhopal
+C-0553,Sanjay Jain,Low Value,North,Punjab,Ludhiana
+C-0371,Sanjay Pillai,Medium Value,West,Maharashtra,Mumbai
+C-0693,Ankit Das,High Value,Central,Chhattisgarh,Raipur
+C-0403,Suresh Iyer,Medium Value,North,Haryana,Gurugram
+C-0065,Anita Deshmukh,Low Value,East,Odisha,Bhubaneswar
+C-0537,Anita Mehta,Medium Value,West,Rajasthan,Jaipur
+C-0665,Rina Reddy,Low Value,South,Kerala,Kochi
+C-0373,Aarav Chavan,High Value,South,Telangana,Hyderabad
+C-0462,Anita Patil,High Value,South,Tamil Nadu,Chennai
+C-0560,Isha Pillai,Medium Value,West,Maharashtra,Mumbai
+C-0233,Suresh Joshi,Medium Value,South,Karnataka,Bengaluru
+C-0109,Divya Deshmukh,Medium Value,North,Delhi,Delhi
+C-0750,Meera Banerjee,Medium Value,East,Bihar,Patna
+C-0972,Vivaan Sharma,High Value,West,Maharashtra,Pune
+C-0140,Amit Pillai,Low Value,West,Maharashtra,Mumbai
+C-0857,Suresh Sharma,Low Value,West,Maharashtra,Pune
+C-0497,Sanjay Reddy,High Value,Central,Madhya Pradesh,Indore
+C-0577,Ankit Nair,High Value,East,Bihar,Patna
+C-0911,Neha Reddy,Low Value,North,Punjab,Ludhiana
+C-0325,Sanjay Kulkarni,Medium Value,East,West Bengal,Kolkata
+C-0197,Aditya Nair,Medium Value,North,Delhi,Delhi
+C-0203,Ankit Reddy,Medium Value,West,Gujarat,Ahmedabad
+C-0340,Rohan Das,Low Value,North,Haryana,Gurugram
+C-0601,Ankit Mehta,Medium Value,South,Tamil Nadu,Chennai
+C-0042,Sanjay Kulkarni,Low Value,West,Gujarat,Ahmedabad
+C-0296,Aditya Kulkarni,Low Value,West,Maharashtra,Pune
+C-0067,Pooja Singh,Low Value,East,Odisha,Bhubaneswar
+C-0045,Kavita Kulkarni,Low Value,South,Tamil Nadu,Chennai
+C-0033,Aditya Shah,Low Value,North,Punjab,Ludhiana
+C-0328,Suresh Joshi,Low Value,West,Rajasthan,Jaipur
+C-0719,Vikram Gupta,Medium Value,South,Karnataka,Bengaluru
+C-0432,Manoj Reddy,Medium Value,West,Maharashtra,Mumbai
+C-0430,Karan Jain,High Value,East,Odisha,Bhubaneswar
+C-0490,Manoj Shah,Low Value,Central,Madhya Pradesh,Indore
+C-0414,Pooja Nair,Medium Value,North,Uttar Pradesh,Lucknow
+C-0966,Sanjay Joshi,Low Value,West,Gujarat,Ahmedabad
+C-0659,Amit Kulkarni,High Value,North,Uttar Pradesh,Lucknow
+C-0035,Ankit Banerjee,Medium Value,South,Kerala,Kochi
+C-0186,Aditya Joshi,Medium Value,South,Tamil Nadu,Chennai
+C-0299,Neha Jain,Medium Value,South,Telangana,Hyderabad
+C-0583,Kavita Mehta,Medium Value,West,Maharashtra,Mumbai
+C-0581,Rohan Kulkarni,High Value,West,Maharashtra,Mumbai
+C-0760,Aditya Shah,High Value,West,Gujarat,Ahmedabad
+C-0257,Rohan Deshmukh,Low Value,East,Odisha,Bhubaneswar
+C-0761,Aditya Gupta,High Value,North,Delhi,Delhi
+C-0962,Ankit Mehta,Low Value,North,Punjab,Ludhiana
+C-0361,Priya Khan,Low Value,North,Punjab,Ludhiana
+C-0711,Aditya Verma,Low Value,Central,Madhya Pradesh,Indore
+C-0061,Sneha Das,Low Value,South,Telangana,Hyderabad
+C-0524,Amit Rao,Medium Value,North,Uttar Pradesh,Lucknow
+C-0481,Vivaan Sharma,Medium Value,North,Punjab,Ludhiana
+C-0181,Manoj Joshi,Medium Value,West,Maharashtra,Mumbai
+C-0821,Vikram Reddy,Medium Value,South,Tamil Nadu,Chennai
+C-0722,Isha Jain,Low Value,South,Karnataka,Bengaluru
+C-0626,Rina Jain,Low Value,North,Uttar Pradesh,Lucknow
+C-0766,Ankit Rao,Medium Value,South,Tamil Nadu,Chennai
+C-0806,Anita Pillai,Low Value,North,Haryana,Gurugram
+C-0629,Divya Iyer,Low Value,North,Delhi,Delhi
+C-0779,Pooja Chavan,Low Value,Central,Chhattisgarh,Raipur
+C-0580,Priya Shah,Low Value,Central,Madhya Pradesh,Bhopal
+C-0234,Vikram Shah,High Value,South,Kerala,Kochi
+C-0950,Deepak Iyer,Low Value,South,Tamil Nadu,Chennai
+C-0221,Vivaan Jain,Medium Value,North,Uttar Pradesh,Lucknow
+C-0226,Neha Nair,Medium Value,Central,Chhattisgarh,Raipur
+C-0903,Sanjay Rao,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0768,Kavita Iyer,High Value,North,Uttar Pradesh,Lucknow
+C-0538,Neha Singh,High Value,West,Maharashtra,Pune
+C-0519,Rahul Iyer,Low Value,South,Kerala,Kochi
+C-0755,Anita Gupta,Medium Value,West,Rajasthan,Jaipur
+C-0579,Vivaan Singh,High Value,South,Karnataka,Bengaluru
+C-0910,Anita Reddy,Low Value,West,Maharashtra,Mumbai
+C-0384,Rohan Verma,High Value,North,Delhi,Delhi
+C-0841,Sanjay Mehta,High Value,North,Punjab,Ludhiana
+C-0706,Divya Shah,Medium Value,North,Uttar Pradesh,Lucknow
+C-0426,Divya Mehta,Medium Value,South,Karnataka,Bengaluru
+C-0725,Meera Chavan,Low Value,Central,Madhya Pradesh,Bhopal
+C-0835,Rina Deshmukh,High Value,West,Maharashtra,Mumbai
+C-0653,Suresh Gupta,High Value,East,Odisha,Bhubaneswar
+C-0898,Suresh Reddy,Low Value,North,Haryana,Gurugram
+C-0316,Sanjay Mehta,High Value,East,Odisha,Bhubaneswar
+C-0185,Suresh Patil,High Value,South,Karnataka,Bengaluru
+C-0921,Anita Reddy,Low Value,South,Telangana,Hyderabad
+C-0744,Suresh Nair,Medium Value,West,Rajasthan,Jaipur
+C-0618,Rohan Pillai,Low Value,South,Telangana,Hyderabad
+C-0890,Deepak Jain,Medium Value,South,Telangana,Hyderabad
+C-0385,Divya Patil,Medium Value,South,Tamil Nadu,Chennai
+C-0901,Aarav Banerjee,High Value,North,Delhi,Delhi
+C-0239,Rahul Joshi,Low Value,West,Maharashtra,Pune
+C-0871,Pooja Singh,Low Value,South,Tamil Nadu,Chennai
+C-0954,Vivaan Banerjee,Low Value,West,Gujarat,Ahmedabad
+C-0864,Deepak Chavan,Medium Value,West,Gujarat,Ahmedabad
+C-0813,Amit Rao,Low Value,West,Rajasthan,Jaipur
+C-0322,Aarav Deshmukh,Low Value,West,Gujarat,Ahmedabad
+C-0339,Meera Iyer,High Value,North,Haryana,Gurugram
+C-0386,Karan Shah,High Value,South,Karnataka,Bengaluru
+C-0041,Deepak Joshi,Medium Value,South,Karnataka,Bengaluru
+C-0891,Pooja Khan,Medium Value,North,Uttar Pradesh,Lucknow
+C-0716,Priya Reddy,High Value,West,Maharashtra,Pune
+C-0926,Vikram Deshmukh,High Value,North,Punjab,Ludhiana
+C-0644,Ankit Joshi,Low Value,East,Bihar,Patna
+C-0663,Ankit Sharma,Medium Value,South,Karnataka,Bengaluru
+C-0818,Rohan Verma,Low Value,South,Kerala,Kochi
+C-0957,Kavita Singh,High Value,West,Maharashtra,Pune
+C-0258,Vikram Patil,High Value,West,Maharashtra,Mumbai
+C-0253,Sneha Patil,Low Value,Central,Madhya Pradesh,Bhopal
+C-0717,Vivaan Singh,Low Value,West,Maharashtra,Mumbai
+C-0863,Deepak Pillai,Low Value,North,Punjab,Ludhiana
+C-0252,Divya Chavan,Low Value,West,Gujarat,Ahmedabad
+C-0408,Rahul Das,Low Value,East,Bihar,Patna
+C-0899,Anita Reddy,Medium Value,North,Punjab,Ludhiana
+C-0816,Priya Joshi,Low Value,South,Karnataka,Bengaluru
+C-0515,Deepak Kulkarni,Low Value,West,Maharashtra,Pune
+C-0502,Pooja Joshi,High Value,South,Tamil Nadu,Chennai
+C-0963,Ankit Verma,Medium Value,West,Rajasthan,Jaipur
+C-0412,Divya Joshi,Low Value,North,Delhi,Delhi
+C-0762,Karan Iyer,Low Value,East,Odisha,Bhubaneswar
+C-0872,Sanjay Khan,Low Value,South,Karnataka,Bengaluru
+C-0525,Meera Deshmukh,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0977,Pooja Chavan,Low Value,East,Bihar,Patna
+C-0658,Vikram Pillai,Low Value,South,Karnataka,Bengaluru
+C-0828,Deepak Verma,Low Value,East,Bihar,Patna
+C-0125,Nikhil Gupta,Medium Value,West,Rajasthan,Jaipur
+C-0873,Vikram Patil,High Value,North,Uttar Pradesh,Lucknow
+C-0874,Nikhil Joshi,Medium Value,West,Maharashtra,Mumbai
+C-0830,Aditya Patil,Low Value,South,Tamil Nadu,Chennai
+C-0758,Amit Das,Low Value,West,Maharashtra,Mumbai
+C-0381,Manoj Deshmukh,High Value,West,Maharashtra,Pune
+C-0223,Sneha Reddy,High Value,East,West Bengal,Kolkata
+C-0025,Ankit Chavan,Low Value,East,Bihar,Patna
+C-0271,Amit Banerjee,Low Value,West,Maharashtra,Pune
+C-0334,Amit Chavan,High Value,North,Delhi,Delhi
+C-0349,Amit Patil,Medium Value,West,Maharashtra,Mumbai
+C-0510,Vikram Pillai,High Value,West,Rajasthan,Jaipur
+C-0341,Vivaan Gupta,High Value,North,Uttar Pradesh,Lucknow
+C-0703,Priya Joshi,Low Value,South,Karnataka,Bengaluru
+C-0932,Sanjay Chavan,High Value,South,Tamil Nadu,Chennai
+C-0542,Rohan Iyer,High Value,West,Maharashtra,Mumbai
+C-0721,Isha Jain,Medium Value,West,Gujarat,Ahmedabad
+C-0151,Anita Joshi,Low Value,West,Maharashtra,Mumbai
+C-0277,Kavita Sharma,Medium Value,West,Gujarat,Ahmedabad
+C-0282,Suresh Sharma,Low Value,East,West Bengal,Kolkata
+C-0406,Amit Pillai,Low Value,Central,Madhya Pradesh,Bhopal
+C-0168,Aarav Das,Medium Value,North,Uttar Pradesh,Lucknow
+C-0374,Vikram Singh,Medium Value,East,West Bengal,Kolkata
+C-0532,Rohan Sharma,Low Value,Central,Madhya Pradesh,Bhopal
+C-0865,Nikhil Shah,Low Value,West,Rajasthan,Jaipur
+C-0363,Ankit Patil,Medium Value,West,Rajasthan,Jaipur
+C-0796,Pooja Das,Medium Value,Central,Chhattisgarh,Raipur
+C-0887,Vivaan Verma,Low Value,West,Maharashtra,Mumbai
+C-0573,Deepak Joshi,Low Value,West,Maharashtra,Mumbai
+C-0792,Nikhil Shah,Low Value,Central,Madhya Pradesh,Bhopal
+C-0251,Ankit Rao,Low Value,North,Delhi,Delhi
+C-0604,Sanjay Singh,Medium Value,West,Maharashtra,Pune
+C-0590,Sneha Patil,Medium Value,North,Uttar Pradesh,Lucknow
+C-0520,Suresh Das,Low Value,South,Tamil Nadu,Chennai
+C-0503,Rohan Patil,High Value,North,Punjab,Ludhiana
+C-0053,Rahul Patil,Low Value,East,Odisha,Bhubaneswar
+C-0391,Ankit Banerjee,High Value,South,Kerala,Kochi
+C-0753,Neha Joshi,Low Value,East,Bihar,Patna
+C-0569,Sneha Patil,Low Value,West,Rajasthan,Jaipur
+C-0585,Deepak Das,Medium Value,North,Haryana,Gurugram
+C-0853,Rohan Verma,Medium Value,North,Haryana,Gurugram
+C-0674,Nikhil Nair,Medium Value,North,Uttar Pradesh,Lucknow
+C-0909,Rina Deshmukh,High Value,South,Tamil Nadu,Chennai
+C-0563,Rohan Pillai,Low Value,Central,Chhattisgarh,Raipur
+C-0098,Isha Chavan,Low Value,South,Kerala,Kochi
+C-0199,Rina Khan,Low Value,East,Odisha,Bhubaneswar
+C-0892,Aarav Das,Medium Value,South,Tamil Nadu,Chennai
+C-0418,Neha Jain,Medium Value,North,Uttar Pradesh,Lucknow
+C-0313,Vivaan Rao,High Value,West,Maharashtra,Mumbai
+C-0453,Meera Jain,Medium Value,West,Gujarat,Ahmedabad
+C-0049,Nikhil Jain,Low Value,North,Delhi,Delhi
+C-0119,Ankit Khan,Medium Value,South,Karnataka,Bengaluru
+C-0811,Karan Gupta,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0668,Priya Verma,Low Value,South,Kerala,Kochi
+C-0906,Pooja Patil,Medium Value,East,Bihar,Patna
+C-0968,Vivaan Gupta,Low Value,West,Maharashtra,Pune
+C-0517,Manoj Chavan,Medium Value,North,Haryana,Gurugram
+C-0733,Neha Nair,Low Value,West,Rajasthan,Jaipur
+C-0627,Suresh Shah,Medium Value,South,Tamil Nadu,Chennai
+C-0311,Aditya Das,Low Value,South,Kerala,Kochi
+C-0611,Neha Chavan,Low Value,South,Karnataka,Bengaluru
+C-0413,Meera Shah,Medium Value,North,Punjab,Ludhiana
+C-0043,Pooja Joshi,Low Value,West,Gujarat,Ahmedabad
+C-0204,Nikhil Patil,Medium Value,South,Tamil Nadu,Chennai
+C-0883,Isha Khan,Medium Value,South,Karnataka,Bengaluru
+C-0495,Vivaan Kulkarni,Low Value,West,Maharashtra,Pune
+C-0458,Pooja Singh,Medium Value,East,West Bengal,Kolkata
+C-0593,Vikram Banerjee,Low Value,East,West Bengal,Kolkata
+C-0231,Divya Nair,Medium Value,North,Punjab,Ludhiana
+C-0885,Sneha Deshmukh,Low Value,South,Tamil Nadu,Chennai
+C-0474,Manoj Gupta,Medium Value,West,Rajasthan,Jaipur
+C-0379,Meera Pillai,Medium Value,West,Rajasthan,Jaipur
+C-0241,Karan Verma,Low Value,North,Punjab,Ludhiana
+C-0172,Sneha Banerjee,High Value,West,Maharashtra,Mumbai
+C-0939,Divya Deshmukh,Low Value,North,Haryana,Gurugram
+C-0589,Kavita Verma,High Value,South,Telangana,Hyderabad
+C-0991,Suresh Singh,High Value,East,Bihar,Patna
+C-0680,Vikram Mehta,Medium Value,West,Gujarat,Ahmedabad
+C-0183,Ankit Das,Medium Value,South,Karnataka,Bengaluru
+C-0209,Deepak Kulkarni,Medium Value,West,Rajasthan,Jaipur
+C-0401,Sanjay Gupta,Low Value,West,Maharashtra,Mumbai
+C-0635,Manoj Chavan,Low Value,East,Odisha,Bhubaneswar
+C-0267,Rina Joshi,Low Value,South,Telangana,Hyderabad
+C-0682,Suresh Reddy,Low Value,West,Gujarat,Ahmedabad
+C-0736,Aarav Patil,Medium Value,South,Telangana,Hyderabad
+C-0809,Amit Mehta,High Value,West,Maharashtra,Pune
+C-0182,Meera Nair,High Value,South,Tamil Nadu,Chennai
+C-0163,Deepak Das,Medium Value,Central,Chhattisgarh,Raipur
+C-0980,Vivaan Iyer,Medium Value,West,Gujarat,Ahmedabad
+C-0475,Rahul Mehta,Medium Value,South,Karnataka,Bengaluru
+C-0184,Rina Mehta,Low Value,Central,Chhattisgarh,Raipur
+C-0747,Isha Sharma,Medium Value,East,Odisha,Bhubaneswar
+C-0843,Pooja Jain,Low Value,North,Delhi,Delhi
+C-0876,Rohan Joshi,Low Value,North,Haryana,Gurugram
+C-0292,Manoj Nair,Low Value,South,Tamil Nadu,Chennai
+C-0786,Anita Das,Low Value,North,Punjab,Ludhiana
+C-0471,Amit Iyer,Low Value,North,Uttar Pradesh,Lucknow
+C-0201,Ankit Rao,Medium Value,North,Punjab,Ludhiana
+C-0710,Neha Deshmukh,Low Value,Central,Madhya Pradesh,Indore
+C-0561,Meera Singh,Medium Value,South,Tamil Nadu,Chennai
+C-0380,Sanjay Deshmukh,Low Value,North,Uttar Pradesh,Lucknow
+C-0259,Vivaan Singh,High Value,West,Maharashtra,Pune
+C-0428,Ankit Nair,High Value,South,Karnataka,Bengaluru
+C-0188,Priya Das,Low Value,South,Tamil Nadu,Chennai
+C-0606,Vikram Chavan,Low Value,East,West Bengal,Kolkata
+C-0552,Deepak Sharma,Low Value,North,Haryana,Gurugram
+C-0424,Manoj Verma,Medium Value,South,Telangana,Hyderabad
+C-0699,Kavita Mehta,Low Value,North,Haryana,Gurugram
+C-0675,Amit Verma,Medium Value,East,Odisha,Bhubaneswar
+C-0742,Karan Sharma,Low Value,West,Maharashtra,Mumbai
+C-0802,Kavita Shah,Low Value,West,Rajasthan,Jaipur
+C-0236,Sanjay Chavan,Low Value,South,Tamil Nadu,Chennai
+C-0671,Rahul Gupta,Low Value,North,Uttar Pradesh,Lucknow
+C-0662,Suresh Jain,Medium Value,West,Maharashtra,Mumbai
+C-0486,Aditya Reddy,Low Value,West,Gujarat,Ahmedabad
+C-0227,Divya Joshi,Low Value,West,Gujarat,Ahmedabad
+C-0206,Aditya Reddy,Medium Value,North,Punjab,Ludhiana
+C-0249,Rohan Deshmukh,Medium Value,West,Rajasthan,Jaipur
+C-0678,Karan Singh,Low Value,West,Rajasthan,Jaipur
+C-0368,Sneha Nair,Low Value,West,Maharashtra,Pune
+C-0423,Aditya Shah,Low Value,West,Gujarat,Ahmedabad
+C-0723,Nikhil Singh,Medium Value,Central,Madhya Pradesh,Indore
+C-0008,Isha Khan,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0512,Rina Sharma,Medium Value,West,Gujarat,Ahmedabad
+C-0570,Rina Das,Low Value,South,Tamil Nadu,Chennai
+C-0690,Priya Kulkarni,Low Value,North,Delhi,Delhi
+C-0360,Deepak Banerjee,Medium Value,South,Telangana,Hyderabad
+C-0615,Vikram Verma,Low Value,North,Haryana,Gurugram
+C-0937,Divya Banerjee,Low Value,North,Delhi,Delhi
+C-0780,Pooja Singh,Medium Value,West,Maharashtra,Mumbai
+C-0566,Vivaan Jain,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0845,Karan Pillai,Low Value,East,West Bengal,Kolkata
+C-0587,Meera Chavan,Low Value,West,Maharashtra,Mumbai
+C-0262,Priya Khan,Low Value,North,Haryana,Gurugram
+C-0670,Kavita Das,Low Value,East,Odisha,Bhubaneswar
+C-0870,Kavita Singh,High Value,West,Rajasthan,Jaipur
+C-0756,Vikram Kulkarni,Medium Value,South,Tamil Nadu,Chennai
+C-0213,Vivaan Singh,High Value,South,Kerala,Kochi
+C-0488,Sanjay Gupta,High Value,North,Punjab,Ludhiana
+C-0345,Karan Pillai,Low Value,North,Punjab,Ludhiana
+C-0354,Suresh Joshi,Low Value,West,Gujarat,Ahmedabad
+C-0803,Karan Pillai,Low Value,South,Kerala,Kochi
+C-0842,Deepak Patil,Medium Value,East,Bihar,Patna
+C-0312,Nikhil Shah,Low Value,West,Rajasthan,Jaipur
+C-0878,Nikhil Rao,Low Value,Central,Chhattisgarh,Raipur
+C-0362,Sneha Jain,Low Value,South,Telangana,Hyderabad
+C-0402,Kavita Khan,High Value,West,Gujarat,Ahmedabad
+C-0034,Karan Singh,High Value,South,Telangana,Hyderabad
+C-0961,Neha Singh,Medium Value,North,Delhi,Delhi
+C-0846,Ankit Gupta,Low Value,West,Maharashtra,Pune
+C-0900,Anita Mehta,Low Value,South,Karnataka,Bengaluru
+C-0246,Ankit Das,Low Value,North,Haryana,Gurugram
+C-0338,Anita Rao,Low Value,South,Telangana,Hyderabad
+C-0463,Karan Gupta,Low Value,South,Telangana,Hyderabad
+C-0435,Meera Das,Low Value,South,Karnataka,Bengaluru
+C-0429,Karan Verma,Low Value,Central,Madhya Pradesh,Indore
+C-0996,Pooja Khan,Medium Value,North,Haryana,Gurugram
+C-0765,Nikhil Verma,Medium Value,West,Maharashtra,Mumbai
+C-0808,Vivaan Gupta,Low Value,South,Karnataka,Bengaluru
+C-0617,Priya Nair,High Value,West,Maharashtra,Mumbai
+C-0526,Suresh Banerjee,Low Value,North,Haryana,Gurugram
+C-0727,Anita Reddy,Low Value,North,Uttar Pradesh,Lucknow
+C-0377,Meera Pillai,Low Value,West,Rajasthan,Jaipur
+C-0177,Ankit Pillai,Low Value,South,Tamil Nadu,Chennai
+C-0335,Sanjay Reddy,Medium Value,Central,Madhya Pradesh,Indore
+C-0247,Sanjay Shah,Low Value,West,Maharashtra,Pune
+C-0920,Isha Joshi,Low Value,West,Maharashtra,Pune
+C-0222,Amit Deshmukh,Low Value,North,Uttar Pradesh,Lucknow
+C-0771,Manoj Khan,Medium Value,North,Uttar Pradesh,Lucknow
+C-0572,Amit Reddy,Medium Value,East,Odisha,Bhubaneswar
+C-0260,Karan Banerjee,Low Value,West,Maharashtra,Mumbai
+C-0788,Priya Nair,High Value,Central,Madhya Pradesh,Indore
+C-0574,Priya Nair,Medium Value,South,Telangana,Hyderabad
+C-0547,Pooja Khan,Medium Value,East,West Bengal,Kolkata
+C-0793,Rahul Deshmukh,High Value,North,Punjab,Ludhiana
+C-0439,Meera Verma,Low Value,Central,Chhattisgarh,Raipur
+C-0477,Karan Mehta,Medium Value,North,Haryana,Gurugram
+C-0778,Meera Sharma,Low Value,North,Delhi,Delhi
+C-0397,Sneha Iyer,Medium Value,West,Rajasthan,Jaipur
+C-0927,Priya Deshmukh,Low Value,North,Delhi,Delhi
+C-0395,Manoj Kulkarni,Low Value,East,Bihar,Patna
+C-0164,Kavita Singh,Low Value,South,Telangana,Hyderabad
+C-0337,Vivaan Mehta,Low Value,Central,Chhattisgarh,Raipur
+C-0297,Kavita Gupta,Low Value,West,Maharashtra,Mumbai
+C-0594,Karan Patil,Medium Value,South,Tamil Nadu,Chennai
+C-0882,Rahul Joshi,Low Value,South,Telangana,Hyderabad
+C-0415,Rina Chavan,Low Value,South,Karnataka,Bengaluru
+C-0576,Aarav Banerjee,Low Value,West,Rajasthan,Jaipur
+C-0772,Ankit Khan,Medium Value,West,Rajasthan,Jaipur
+C-0076,Kavita Joshi,Low Value,South,Kerala,Kochi
+C-0970,Suresh Jain,Medium Value,South,Telangana,Hyderabad
+C-0868,Pooja Singh,Medium Value,Central,Madhya Pradesh,Indore
+C-0905,Vikram Rao,Low Value,North,Delhi,Delhi
+C-0303,Aditya Nair,Low Value,North,Haryana,Gurugram
+C-0073,Rina Gupta,Low Value,West,Maharashtra,Pune
+C-0060,Amit Jain,Medium Value,West,Maharashtra,Mumbai
+C-0707,Kavita Sharma,Medium Value,North,Punjab,Ludhiana
+C-0437,Nikhil Kulkarni,Medium Value,South,Telangana,Hyderabad
+C-0769,Priya Jain,Medium Value,East,West Bengal,Kolkata
+C-0852,Sneha Mehta,Low Value,West,Maharashtra,Mumbai
+C-0914,Suresh Rao,Low Value,West,Gujarat,Ahmedabad
+C-0240,Manoj Rao,Low Value,West,Gujarat,Ahmedabad
+C-0971,Aditya Nair,Medium Value,North,Delhi,Delhi
+C-0824,Rahul Jain,Low Value,South,Kerala,Kochi
+C-0987,Suresh Deshmukh,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0250,Pooja Iyer,Low Value,West,Maharashtra,Pune
+C-0801,Manoj Shah,Low Value,North,Delhi,Delhi
+C-0427,Rohan Singh,Medium Value,West,Maharashtra,Pune
+C-0154,Neha Kulkarni,Low Value,West,Gujarat,Ahmedabad
+C-0565,Vikram Banerjee,Medium Value,West,Gujarat,Ahmedabad
+C-0759,Rina Khan,Medium Value,Central,Madhya Pradesh,Indore
+C-0320,Aditya Kulkarni,Medium Value,North,Punjab,Ludhiana
+C-0214,Aditya Jain,Medium Value,South,Tamil Nadu,Chennai
+C-0333,Divya Gupta,Low Value,East,Odisha,Bhubaneswar
+C-0272,Sanjay Rao,Medium Value,West,Maharashtra,Pune
+C-0907,Rahul Verma,Low Value,East,West Bengal,Kolkata
+C-0655,Pooja Chavan,High Value,North,Delhi,Delhi
+C-0613,Priya Iyer,Low Value,West,Maharashtra,Pune
+C-0739,Aarav Gupta,Low Value,South,Karnataka,Bengaluru
+C-0794,Neha Iyer,Low Value,North,Delhi,Delhi
+C-0466,Rohan Gupta,Low Value,West,Rajasthan,Jaipur
+C-0724,Sanjay Reddy,High Value,North,Punjab,Ludhiana
+C-0645,Nikhil Kulkarni,Medium Value,Central,Madhya Pradesh,Indore
+C-0331,Amit Jain,Low Value,West,Maharashtra,Mumbai
+C-0952,Isha Kulkarni,High Value,South,Kerala,Kochi
+C-0457,Sneha Banerjee,Low Value,East,Bihar,Patna
+C-0888,Deepak Pillai,Low Value,Central,Chhattisgarh,Raipur
+C-0394,Manoj Patil,Low Value,West,Rajasthan,Jaipur
+C-0767,Rohan Khan,Low Value,Central,Madhya Pradesh,Bhopal
+C-0464,Nikhil Singh,Medium Value,North,Delhi,Delhi
+C-0752,Rina Reddy,High Value,South,Telangana,Hyderabad
+C-0175,Divya Joshi,Low Value,North,Uttar Pradesh,Lucknow
+C-0676,Isha Nair,Low Value,North,Punjab,Ludhiana
+C-0476,Karan Khan,High Value,North,Punjab,Ludhiana
+C-0200,Anita Rao,Low Value,West,Rajasthan,Jaipur
+C-0232,Amit Kulkarni,Low Value,Central,Madhya Pradesh,Bhopal
+C-0790,Isha Gupta,Low Value,West,Rajasthan,Jaipur
+C-0993,Rohan Jain,High Value,North,Delhi,Delhi
+C-0307,Priya Nair,Medium Value,South,Telangana,Hyderabad
+C-0505,Rohan Deshmukh,Low Value,West,Gujarat,Ahmedabad
+C-0764,Isha Patil,Low Value,West,Gujarat,Ahmedabad
+C-0210,Isha Reddy,Low Value,West,Maharashtra,Mumbai
+C-0877,Meera Khan,Low Value,West,Maharashtra,Pune
+C-0352,Suresh Mehta,High Value,West,Rajasthan,Jaipur
+C-0235,Suresh Jain,Low Value,West,Gujarat,Ahmedabad
+C-0879,Amit Shah,Low Value,West,Gujarat,Ahmedabad
+C-0564,Deepak Verma,Low Value,South,Telangana,Hyderabad
+C-0279,Amit Nair,Medium Value,Central,Chhattisgarh,Raipur
+C-0603,Kavita Iyer,Medium Value,South,Tamil Nadu,Chennai
+C-0697,Rahul Mehta,Low Value,South,Karnataka,Bengaluru
+C-0216,Meera Verma,Low Value,South,Telangana,Hyderabad
+C-0967,Manoj Singh,Low Value,North,Uttar Pradesh,Lucknow
+C-0734,Vivaan Joshi,Low Value,North,Punjab,Ludhiana
+C-0196,Vikram Sharma,Low Value,Central,Madhya Pradesh,Indore
+C-0614,Kavita Kulkarni,Low Value,Central,Madhya Pradesh,Indore
+C-0886,Divya Khan,Low Value,West,Rajasthan,Jaipur
+C-0620,Divya Deshmukh,Low Value,West,Maharashtra,Mumbai
+C-0064,Priya Mehta,Low Value,Central,Chhattisgarh,Raipur
+C-0965,Divya Joshi,Low Value,North,Punjab,Ludhiana
+C-0269,Rahul Gupta,Low Value,Central,Madhya Pradesh,Bhopal
+C-0692,Deepak Nair,Medium Value,North,Delhi,Delhi
+C-0696,Rina Reddy,Low Value,North,Punjab,Ludhiana
+C-0804,Manoj Patil,Low Value,West,Rajasthan,Jaipur
+C-0207,Pooja Joshi,Low Value,South,Karnataka,Bengaluru
+C-0293,Rina Mehta,Low Value,West,Gujarat,Ahmedabad
+C-0205,Isha Das,Medium Value,North,Haryana,Gurugram
+C-0310,Vivaan Rao,High Value,West,Rajasthan,Jaipur
+C-0791,Pooja Iyer,Low Value,East,Odisha,Bhubaneswar
+C-0298,Deepak Shah,Low Value,North,Uttar Pradesh,Lucknow
+C-0925,Priya Jain,Low Value,West,Gujarat,Ahmedabad
+C-0624,Sanjay Pillai,High Value,South,Telangana,Hyderabad
+C-0833,Aditya Iyer,High Value,East,Odisha,Bhubaneswar
+C-0817,Karan Patil,Low Value,East,West Bengal,Kolkata
+C-0848,Anita Nair,Low Value,West,Rajasthan,Jaipur
+C-0544,Anita Pillai,Low Value,West,Maharashtra,Pune
+C-0438,Neha Patil,Low Value,West,Rajasthan,Jaipur
+C-0059,Nikhil Pillai,Low Value,North,Uttar Pradesh,Lucknow
+C-0775,Amit Mehta,Low Value,East,West Bengal,Kolkata
+C-0455,Nikhil Das,Low Value,South,Kerala,Kochi
+C-0701,Isha Banerjee,High Value,North,Haryana,Gurugram
+C-0372,Vivaan Rao,High Value,Central,Chhattisgarh,Raipur
+C-0268,Neha Khan,Low Value,West,Rajasthan,Jaipur
+C-0346,Aarav Iyer,Low Value,North,Uttar Pradesh,Lucknow
+C-0280,Sanjay Iyer,Low Value,South,Karnataka,Bengaluru
+C-0740,Kavita Chavan,High Value,South,Tamil Nadu,Chennai
+C-0194,Meera Khan,Low Value,North,Haryana,Gurugram
+C-0276,Sneha Das,Medium Value,Central,Chhattisgarh,Raipur
+C-0595,Divya Khan,Medium Value,North,Uttar Pradesh,Lucknow
+C-0305,Amit Banerjee,Medium Value,West,Gujarat,Ahmedabad
+C-0308,Neha Shah,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0483,Ankit Reddy,Low Value,South,Karnataka,Bengaluru
+C-0820,Sanjay Gupta,Medium Value,South,Telangana,Hyderabad
+C-0211,Aarav Patil,Low Value,West,Rajasthan,Jaipur
+C-0609,Pooja Deshmukh,Low Value,East,Bihar,Patna
+C-0027,Vivaan Patil,High Value,North,Haryana,Gurugram
+C-0376,Rohan Verma,Medium Value,East,West Bengal,Kolkata
+C-0075,Priya Joshi,Medium Value,West,Gujarat,Ahmedabad
+C-0822,Vivaan Joshi,Low Value,South,Karnataka,Bengaluru
+C-0685,Aditya Deshmukh,Low Value,Central,Madhya Pradesh,Bhopal
+C-0344,Aarav Jain,Low Value,Central,Chhattisgarh,Raipur
+C-0908,Rohan Kulkarni,Low Value,West,Maharashtra,Mumbai
+C-0218,Suresh Chavan,Low Value,West,Gujarat,Ahmedabad
+C-0628,Amit Jain,Low Value,Central,Chhattisgarh,Raipur
+C-0431,Suresh Khan,Low Value,West,Maharashtra,Mumbai
+C-0867,Priya Khan,Medium Value,South,Kerala,Kochi
+C-0979,Priya Khan,Medium Value,West,Maharashtra,Mumbai
+C-0859,Vikram Verma,Low Value,North,Punjab,Ludhiana
+C-0321,Suresh Iyer,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0436,Manoj Das,Medium Value,South,Telangana,Hyderabad
+C-0728,Manoj Nair,Low Value,West,Maharashtra,Mumbai
+C-0840,Nikhil Patil,Low Value,South,Telangana,Hyderabad
+C-0647,Aarav Joshi,Low Value,East,Bihar,Patna
+C-0295,Pooja Gupta,Low Value,West,Rajasthan,Jaipur
+C-0582,Rohan Shah,Low Value,North,Haryana,Gurugram
+C-0995,Pooja Singh,Low Value,East,Bihar,Patna
+C-0480,Rahul Deshmukh,Low Value,West,Rajasthan,Jaipur
+C-0562,Anita Pillai,Low Value,West,Gujarat,Ahmedabad
+C-0264,Vikram Kulkarni,Low Value,East,West Bengal,Kolkata
+C-0479,Anita Mehta,Low Value,North,Punjab,Ludhiana
+C-0409,Sneha Iyer,Medium Value,Central,Madhya Pradesh,Indore
+C-0078,Neha Pillai,Medium Value,West,Gujarat,Ahmedabad
+C-0831,Aditya Mehta,Low Value,West,Maharashtra,Pune
+C-0990,Ankit Das,Low Value,South,Tamil Nadu,Chennai
+C-0823,Vikram Gupta,Low Value,North,Haryana,Gurugram
+C-0229,Nikhil Verma,Low Value,South,Kerala,Kochi
+C-0357,Rina Khan,Medium Value,East,Odisha,Bhubaneswar
+C-0919,Aditya Singh,Medium Value,North,Delhi,Delhi
+C-0924,Sneha Jain,Medium Value,West,Maharashtra,Pune
+C-0978,Nikhil Shah,Low Value,West,Rajasthan,Jaipur
+C-0912,Ankit Patil,Low Value,South,Tamil Nadu,Chennai
+C-0893,Aarav Jain,Low Value,South,Kerala,Kochi
+C-0855,Karan Khan,Low Value,North,Punjab,Ludhiana
+C-0559,Ankit Deshmukh,Low Value,South,Telangana,Hyderabad
+C-0672,Rahul Mehta,Low Value,Central,Madhya Pradesh,Indore
+C-0190,Kavita Kulkarni,Medium Value,West,Maharashtra,Mumbai
+C-0173,Aarav Kulkarni,High Value,West,Gujarat,Ahmedabad
+C-0256,Anita Gupta,Low Value,West,Gujarat,Ahmedabad
+C-0392,Sneha Singh,Low Value,West,Gujarat,Ahmedabad
+C-0600,Meera Nair,Low Value,North,Punjab,Ludhiana
+C-0387,Neha Deshmukh,Medium Value,North,Punjab,Ludhiana
+C-0242,Aditya Verma,Medium Value,Central,Chhattisgarh,Raipur
+C-0826,Karan Pillai,Low Value,South,Tamil Nadu,Chennai
+C-0598,Priya Nair,Low Value,West,Rajasthan,Jaipur
+C-0444,Manoj Verma,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0637,Pooja Joshi,Medium Value,North,Delhi,Delhi
+C-0281,Rohan Gupta,Low Value,West,Gujarat,Ahmedabad
+C-0681,Isha Deshmukh,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0342,Rohan Sharma,Low Value,North,Haryana,Gurugram
+C-0446,Isha Joshi,Low Value,East,Bihar,Patna
+C-0776,Kavita Jain,Low Value,South,Karnataka,Bengaluru
+C-0641,Rahul Gupta,High Value,North,Delhi,Delhi
+C-0198,Aarav Joshi,Low Value,North,Punjab,Ludhiana
+C-0467,Rohan Gupta,Low Value,South,Kerala,Kochi
+C-0784,Vivaan Jain,Low Value,West,Maharashtra,Pune
+C-0985,Ankit Iyer,Medium Value,South,Tamil Nadu,Chennai
+C-0810,Sneha Mehta,Medium Value,North,Delhi,Delhi
+C-0300,Priya Deshmukh,Low Value,West,Gujarat,Ahmedabad
+C-0383,Rohan Shah,Low Value,West,Rajasthan,Jaipur
+C-0290,Divya Nair,Low Value,Central,Chhattisgarh,Raipur
+C-0936,Anita Kulkarni,Low Value,Central,Madhya Pradesh,Bhopal
+C-0220,Isha Singh,Low Value,East,Odisha,Bhubaneswar
+C-0096,Meera Jain,Low Value,North,Uttar Pradesh,Lucknow
+C-0473,Rina Banerjee,Low Value,North,Delhi,Delhi
+C-0291,Isha Verma,Low Value,West,Maharashtra,Mumbai
+C-0541,Rohan Singh,Low Value,North,Haryana,Gurugram
+C-0514,Karan Das,Low Value,East,West Bengal,Kolkata
+C-0114,Amit Shah,Low Value,West,Rajasthan,Jaipur
+C-0773,Suresh Mehta,Low Value,West,Maharashtra,Mumbai
+C-0159,Anita Pillai,Low Value,South,Telangana,Hyderabad
+C-0283,Rahul Patil,Low Value,Central,Madhya Pradesh,Indore
+C-0684,Rina Das,Low Value,West,Maharashtra,Mumbai
+C-0442,Pooja Kulkarni,Low Value,West,Maharashtra,Pune
+C-0454,Manoj Das,Medium Value,South,Karnataka,Bengaluru
+C-0485,Anita Rao,Low Value,North,Punjab,Ludhiana
+C-0358,Suresh Nair,High Value,North,Haryana,Gurugram
+C-0169,Deepak Verma,Low Value,North,Haryana,Gurugram
+C-0861,Priya Pillai,Low Value,West,Rajasthan,Jaipur
+C-0738,Rina Patil,Medium Value,South,Telangana,Hyderabad
+C-0244,Meera Kulkarni,Low Value,West,Maharashtra,Mumbai
+C-0487,Rahul Deshmukh,Low Value,West,Rajasthan,Jaipur
+C-0294,Karan Iyer,Low Value,South,Karnataka,Bengaluru
+C-0700,Aditya Chavan,Low Value,South,Karnataka,Bengaluru
+C-0355,Sneha Mehta,Low Value,South,Kerala,Kochi
+C-0228,Aarav Shah,Low Value,South,Karnataka,Bengaluru
+C-0202,Anita Gupta,Low Value,South,Kerala,Kochi
+C-0983,Karan Joshi,Low Value,South,Telangana,Hyderabad
+C-0731,Aditya Gupta,Low Value,West,Gujarat,Ahmedabad
+C-0642,Kavita Patil,Low Value,South,Karnataka,Bengaluru
+C-0327,Rina Mehta,Low Value,South,Tamil Nadu,Chennai
+C-0274,Neha Khan,Low Value,North,Haryana,Gurugram
+C-0302,Ankit Chavan,Low Value,East,Odisha,Bhubaneswar
+C-0953,Ankit Reddy,High Value,North,Uttar Pradesh,Lucknow
+C-0470,Deepak Chavan,Medium Value,East,Odisha,Bhubaneswar
+C-0714,Sanjay Nair,Low Value,South,Telangana,Hyderabad
+C-0529,Neha Chavan,Low Value,North,Delhi,Delhi
+C-0265,Priya Rao,Low Value,East,West Bengal,Kolkata
+C-0881,Rina Joshi,Low Value,East,West Bengal,Kolkata
+C-0649,Manoj Khan,Low Value,South,Karnataka,Bengaluru
+C-0774,Karan Das,Low Value,North,Haryana,Gurugram
+C-0225,Aarav Khan,Low Value,West,Rajasthan,Jaipur
+C-0389,Aarav Jain,Low Value,South,Karnataka,Bengaluru
+C-0938,Rohan Das,Low Value,West,Rajasthan,Jaipur
+C-0518,Aditya Singh,Low Value,South,Telangana,Hyderabad
+C-0800,Amit Banerjee,Low Value,South,Telangana,Hyderabad
+C-0850,Nikhil Pillai,Medium Value,West,Gujarat,Ahmedabad
+C-0751,Rahul Gupta,Low Value,North,Punjab,Ludhiana
+C-0607,Meera Singh,Low Value,West,Gujarat,Ahmedabad
+C-0777,Rahul Nair,Low Value,West,Maharashtra,Mumbai
+C-0718,Divya Shah,Low Value,West,Rajasthan,Jaipur
+C-0400,Sneha Deshmukh,Low Value,East,Odisha,Bhubaneswar
+C-0944,Neha Jain,Low Value,South,Telangana,Hyderabad
+C-0530,Amit Gupta,Medium Value,West,Gujarat,Ahmedabad
+C-0166,Vikram Gupta,Low Value,South,Kerala,Kochi
+C-0631,Rahul Shah,Low Value,West,Gujarat,Ahmedabad
+C-0638,Divya Shah,Medium Value,Central,Madhya Pradesh,Bhopal
+C-0348,Sneha Mehta,Low Value,West,Maharashtra,Pune
+C-0548,Karan Iyer,Low Value,South,Kerala,Kochi
+C-0187,Meera Pillai,Low Value,South,Kerala,Kochi
+C-0556,Nikhil Joshi,Low Value,West,Rajasthan,Jaipur

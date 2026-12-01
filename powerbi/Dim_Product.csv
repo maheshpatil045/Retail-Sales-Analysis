@@ -1,0 +1,137 @@
+Product_ID,Product_Name,Category,Sub_Category
+P-1052,Deluxe Binder,Office Supplies,Binders
+P-1111,Pro Accessory,Technology,Accessories
+P-1053,Smart Binder,Office Supplies,Binders
+P-1092,Deluxe Storage Box,Office Supplies,Storage
+P-1023,Pro Furnishing Set,Furniture,Furnishings
+P-1014,Eco Chair,Furniture,Chairs
+P-1019,Compact Furnishing Set,Furniture,Furnishings
+P-1108,Deluxe Accessory,Technology,Accessories
+P-1063,Pro Envelope Pack,Office Supplies,Envelopes
+P-1050,Premium Binder,Office Supplies,Binders
+P-1087,Pro Paper Ream,Office Supplies,Paper
+P-1094,Eco Storage Box,Office Supplies,Storage
+P-1066,Premium Fastener Pack,Office Supplies,Fasteners
+P-1078,Eco Label Pack,Office Supplies,Labels
+P-1133,Smart Phone,Technology,Phones
+P-1007,Pro Bookcase,Furniture,Bookcases
+P-1020,Deluxe Furnishing Set,Furniture,Furnishings
+P-1061,Smart Envelope Pack,Office Supplies,Envelopes
+P-1055,Pro Binder,Office Supplies,Binders
+P-1004,Deluxe Bookcase,Furniture,Bookcases
+P-1076,Deluxe Label Pack,Office Supplies,Labels
+P-1049,Classic Binder,Office Supplies,Binders
+P-1073,Classic Label Pack,Office Supplies,Labels
+P-1091,Compact Storage Box,Office Supplies,Storage
+P-1093,Smart Storage Box,Office Supplies,Storage
+P-1088,Basic Paper Ream,Office Supplies,Paper
+P-1036,Deluxe Appliance,Office Supplies,Appliances
+P-1048,Basic Art Kit,Office Supplies,Art
+P-1010,Premium Chair,Furniture,Chairs
+P-1024,Basic Furnishing Set,Furniture,Furnishings
+P-1128,Basic Machine,Technology,Machines
+P-1126,Eco Machine,Technology,Machines
+P-1022,Eco Furnishing Set,Furniture,Furnishings
+P-1106,Premium Accessory,Technology,Accessories
+P-1064,Basic Envelope Pack,Office Supplies,Envelopes
+P-1107,Compact Accessory,Technology,Accessories
+P-1056,Basic Binder,Office Supplies,Binders
+P-1125,Smart Machine,Technology,Machines
+P-1017,Classic Furnishing Set,Furniture,Furnishings
+P-1059,Compact Envelope Pack,Office Supplies,Envelopes
+P-1085,Smart Paper Ream,Office Supplies,Paper
+P-1099,Compact Supply Kit,Office Supplies,Supplies
+P-1095,Pro Storage Box,Office Supplies,Storage
+P-1034,Premium Appliance,Office Supplies,Appliances
+P-1046,Eco Art Kit,Office Supplies,Art
+P-1132,Deluxe Phone,Technology,Phones
+P-1042,Premium Art Kit,Office Supplies,Art
+P-1062,Eco Envelope Pack,Office Supplies,Envelopes
+P-1102,Eco Supply Kit,Office Supplies,Supplies
+P-1021,Smart Furnishing Set,Furniture,Furnishings
+P-1082,Premium Paper Ream,Office Supplies,Paper
+P-1009,Classic Chair,Furniture,Chairs
+P-1041,Classic Art Kit,Office Supplies,Art
+P-1035,Compact Appliance,Office Supplies,Appliances
+P-1090,Premium Storage Box,Office Supplies,Storage
+P-1080,Basic Label Pack,Office Supplies,Labels
+P-1123,Compact Machine,Technology,Machines
+P-1127,Pro Machine,Technology,Machines
+P-1071,Pro Fastener Pack,Office Supplies,Fasteners
+P-1086,Eco Paper Ream,Office Supplies,Paper
+P-1031,Pro Table,Furniture,Tables
+P-1057,Classic Envelope Pack,Office Supplies,Envelopes
+P-1065,Classic Fastener Pack,Office Supplies,Fasteners
+P-1058,Premium Envelope Pack,Office Supplies,Envelopes
+P-1101,Smart Supply Kit,Office Supplies,Supplies
+P-1081,Classic Paper Ream,Office Supplies,Paper
+P-1100,Deluxe Supply Kit,Office Supplies,Supplies
+P-1003,Compact Bookcase,Furniture,Bookcases
+P-1033,Classic Appliance,Office Supplies,Appliances
+P-1047,Pro Art Kit,Office Supplies,Art
+P-1121,Classic Machine,Technology,Machines
+P-1051,Compact Binder,Office Supplies,Binders
+P-1040,Basic Appliance,Office Supplies,Appliances
+P-1112,Basic Accessory,Technology,Accessories
+P-1118,Eco Copier,Technology,Copiers
+P-1011,Compact Chair,Furniture,Chairs
+P-1110,Eco Accessory,Technology,Accessories
+P-1084,Deluxe Paper Ream,Office Supplies,Paper
+P-1039,Pro Appliance,Office Supplies,Appliances
+P-1006,Eco Bookcase,Furniture,Bookcases
+P-1012,Deluxe Chair,Furniture,Chairs
+P-1096,Basic Storage Box,Office Supplies,Storage
+P-1018,Premium Furnishing Set,Furniture,Furnishings
+P-1135,Pro Phone,Technology,Phones
+P-1124,Deluxe Machine,Technology,Machines
+P-1005,Smart Bookcase,Furniture,Bookcases
+P-1045,Smart Art Kit,Office Supplies,Art
+P-1026,Premium Table,Furniture,Tables
+P-1130,Premium Phone,Technology,Phones
+P-1105,Classic Accessory,Technology,Accessories
+P-1038,Eco Appliance,Office Supplies,Appliances
+P-1109,Smart Accessory,Technology,Accessories
+P-1028,Deluxe Table,Furniture,Tables
+P-1070,Eco Fastener Pack,Office Supplies,Fasteners
+P-1037,Smart Appliance,Office Supplies,Appliances
+P-1067,Compact Fastener Pack,Office Supplies,Fasteners
+P-1072,Basic Fastener Pack,Office Supplies,Fasteners
+P-1008,Basic Bookcase,Furniture,Bookcases
+P-1068,Deluxe Fastener Pack,Office Supplies,Fasteners
+P-1136,Basic Phone,Technology,Phones
+P-1054,Eco Binder,Office Supplies,Binders
+P-1069,Smart Fastener Pack,Office Supplies,Fasteners
+P-1029,Smart Table,Furniture,Tables
+P-1074,Premium Label Pack,Office Supplies,Labels
+P-1030,Eco Table,Furniture,Tables
+P-1134,Eco Phone,Technology,Phones
+P-1044,Deluxe Art Kit,Office Supplies,Art
+P-1129,Classic Phone,Technology,Phones
+P-1079,Pro Label Pack,Office Supplies,Labels
+P-1043,Compact Art Kit,Office Supplies,Art
+P-1097,Classic Supply Kit,Office Supplies,Supplies
+P-1060,Deluxe Envelope Pack,Office Supplies,Envelopes
+P-1122,Premium Machine,Technology,Machines
+P-1032,Basic Table,Furniture,Tables
+P-1083,Compact Paper Ream,Office Supplies,Paper
+P-1103,Pro Supply Kit,Office Supplies,Supplies
+P-1016,Basic Chair,Furniture,Chairs
+P-1098,Premium Supply Kit,Office Supplies,Supplies
+P-1116,Deluxe Copier,Technology,Copiers
+P-1027,Compact Table,Furniture,Tables
+P-1025,Classic Table,Furniture,Tables
+P-1119,Pro Copier,Technology,Copiers
+P-1001,Classic Bookcase,Furniture,Bookcases
+P-1002,Premium Bookcase,Furniture,Bookcases
+P-1015,Pro Chair,Furniture,Chairs
+P-1113,Classic Copier,Technology,Copiers
+P-1089,Classic Storage Box,Office Supplies,Storage
+P-1077,Smart Label Pack,Office Supplies,Labels
+P-1131,Compact Phone,Technology,Phones
+P-1075,Compact Label Pack,Office Supplies,Labels
+P-1013,Smart Chair,Furniture,Chairs
+P-1104,Basic Supply Kit,Office Supplies,Supplies
+P-1117,Smart Copier,Technology,Copiers
+P-1115,Compact Copier,Technology,Copiers
+P-1120,Basic Copier,Technology,Copiers
+P-1114,Premium Copier,Technology,Copiers
